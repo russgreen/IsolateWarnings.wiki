@@ -1,4 +1,6 @@
-With a model open just click on the button to run the command.   
+With a model open, just click on the button to run the command.   
+
+Select which warning elements you want to isolate or click on Isolate All Warnings.
 
 View the errors in the 3D views created called IsolateWarningElements and OverrideWarningElements.
 
